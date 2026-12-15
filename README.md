@@ -35,7 +35,7 @@ An evidence-grounded comparison engine built on top of Stanford OVAL's STORM / C
 → Grounded retrieval
 → Structured verdict synthesis
 
-[Live Demo](https://this-vs-that.fly.dev) · [Code](https://github.com/radcool22/this-vs-that)
+[Live Demo](https://this-vs-that.fly.dev) · [Research](https://kabirgupta.me/papers/this-vs-that.pdf) · [Code](https://github.com/radcool22/this-vs-that)
 
 ---
 
@@ -44,6 +44,8 @@ An evidence-grounded comparison engine built on top of Stanford OVAL's STORM / C
 Investigating whether clinical meaning and uncertainty survive automatic speech transcription.
 
 **Research question:** Does spoken clinical uncertainty survive transcription?
+
+[Paper](https://www.oxfordjss.org/oct-2026-vol-12-issue-1/perceptions-of-ai-assisted-voice-explanations-for-medical-diagnostic-reports-in-multilingual-india)
 
 ---
 
